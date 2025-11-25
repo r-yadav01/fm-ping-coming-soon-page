@@ -33,8 +33,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [hosted on github](https://github.com/r-yadav01/)
-- Live Site URL: [click here](https://r-yadav01.github.io/)
+- Solution URL: [hosted on github](https://github.com/r-yadav01/fm-ping-coming-soon-page)
+- Live Site URL: [click here](https://r-yadav01.github.io/fm-ping-coming-soon-page)
 
 ## My process
 
