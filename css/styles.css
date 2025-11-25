@@ -102,7 +102,7 @@ button:active {
 }
 
 footer {
-  margin: 2rem 0rem 0rem;
+  margin: 4rem 0rem 0rem;
 }
 
 .svgs {
@@ -170,5 +170,9 @@ small {
     position: absolute;
     bottom: -24px;
     left: 48px;
+  }
+
+  footer {
+    margin-top: 2rem;
   }
 }
